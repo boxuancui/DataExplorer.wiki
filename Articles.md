@@ -1,6 +1,6 @@
 |Date|Article|
 |---|---|
-|Vignette|[Introduction to DataExplorer](https://cran.r-project.org/package=DataExplorer/vignettes/dataexplorer-intro.html)|
+|Vignette|[Introduction to DataExplorer](http://boxuancui.github.io/DataExplorer/articles/dataexplorer-intro.html)|
 |2018/09/13|[Kaggle IBM HR Analysis](http://www.rpubs.com/crocker456/419306)|
 |2018/08/21|[Pothole Detection With Machine Learning](http://restanalytics.com/2018-08-21-Pothole-Detection-With-Machine-Learning/)|
 |2018/02/24|[Useful Tools for EDA/Presentation](https://evanm31.github.io/datafest.html)|
