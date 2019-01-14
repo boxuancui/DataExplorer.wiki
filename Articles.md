@@ -1,6 +1,7 @@
 |Date|Article|
 |---|---|
 |Vignette|[Introduction to DataExplorer](http://boxuancui.github.io/DataExplorer/articles/dataexplorer-intro.html)|
+|2018/12/31|[2018’s Top 7 Libraries and Packages for Data Science and AI: Python & R](https://heartbeat.fritz.ai/top-7-libraries-and-packages-of-the-year-for-data-science-and-ai-python-r-6b7cca2bf000)|
 |2018/12/29|[银行信贷数据集探索性数据分析](http://shujuren.org/article/805.html)|
 |2018/12/06|[Exploratory Analysis on NASA Landslides Using DataExplorer and ggplot2](http://www.thinkingondata.com/portfolio/eda-nasa-landslides-dataset-r/)|
 |2018/11/05|[Explore Your Dataset in R](https://www.littlemissdata.com/blog/simple-eda)|
