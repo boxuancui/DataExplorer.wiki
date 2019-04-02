@@ -2,10 +2,12 @@
 |---|---|
 |Vignette|[Introduction to DataExplorer](http://boxuancui.github.io/DataExplorer/articles/dataexplorer-intro.html)|
 |2019/01/24|[Using Caret in R to Classify Term Deposit Subscriptions for a Bank](https://heartbeat.fritz.ai/using-caret-in-r-to-classify-term-deposit-subscriptions-for-a-bank-bd40ff5cc15)|
+|2019/01/04|[Classifying pulsar stars using AI techniques](https://medium.com/duke-ai-society-blog/classifying-pulsar-stars-using-ai-techniques-d2be70c0f691)|
 |2018/12/31|[2018’s Top 7 Libraries and Packages for Data Science and AI: Python & R](https://heartbeat.fritz.ai/top-7-libraries-and-packages-of-the-year-for-data-science-and-ai-python-r-6b7cca2bf000)|
 |2018/12/29|[银行信贷数据集探索性数据分析](http://shujuren.org/article/805.html)|
 |2018/12/06|[Exploratory Analysis on NASA Landslides Using DataExplorer and ggplot2](http://www.thinkingondata.com/portfolio/eda-nasa-landslides-dataset-r/)|
 |2018/11/05|[Explore Your Dataset in R](https://www.littlemissdata.com/blog/simple-eda)|
+|2018/09/24|[App Store review mining with R + Google Cloud Machine Learning](https://towardsdatascience.com/spotify-app-review-mining-with-r-google-cloud-machine-learning-feb6f9c3b75f)|
 |2018/09/13|[Kaggle IBM HR Analysis](http://www.rpubs.com/crocker456/419306)|
 |2018/08/21|[Pothole Detection With Machine Learning](http://restanalytics.com/2018-08-21-Pothole-Detection-With-Machine-Learning/)|
 |2018/08/15|[Credit Risk Modeling and Scorecard Example](https://kimnewzealand.github.io/2018/08/15/credit-risk-modeling/)|
