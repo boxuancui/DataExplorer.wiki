@@ -8,6 +8,7 @@
 |2018/11/05|[Explore Your Dataset in R](https://www.littlemissdata.com/blog/simple-eda)|
 |2018/09/13|[Kaggle IBM HR Analysis](http://www.rpubs.com/crocker456/419306)|
 |2018/08/21|[Pothole Detection With Machine Learning](http://restanalytics.com/2018-08-21-Pothole-Detection-With-Machine-Learning/)|
+|2018/08/15|[Credit Risk Modeling and Scorecard Example](https://kimnewzealand.github.io/2018/08/15/credit-risk-modeling/)|
 |2018/02/24|[Useful Tools for EDA/Presentation](https://evanm31.github.io/datafest.html)|
 |2018/02/16|[Simple Fast Exploratory Data Analysis in R with DataExplorer Package](https://towardsdatascience.com/simple-fast-exploratory-data-analysis-in-r-with-dataexplorer-package-e055348d9619)|
 |2018/02/14|[Blazing Fast EDA in R with DataExplorer](https://datascienceplus.com/blazing-fast-eda-in-r-with-dataexplorer/)|
