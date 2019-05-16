@@ -2,6 +2,7 @@
 |---|---|
 |Vignette|[Introduction to DataExplorer](http://boxuancui.github.io/DataExplorer/articles/dataexplorer-intro.html)|
 |2019/05/10|[Great R packages for data import, wrangling and visualization](https://www.computerworld.com/article/2921176/great-r-packages-for-data-import-wrangling-visualization.html)|
+|2019/05/02|[10 Useful R Packages Data Science & ML Enthusiasts Should Know](https://www.analyticsindiamag.com/10-useful-r-packages-data-science-ml-enthusiasts-should-know/)|
 |2019/04/17|[8 Useful R Packages for Data Science You Aren’t Using (But Should!)](https://www.analyticsvidhya.com/blog/2019/04/8-useful-r-packages-data-science/)|
 |2019/03/27|[The Landscape of R Packages for Automated Exploratory Data Analysis](https://arxiv.org/pdf/1904.02101.pdf)|
 |2019/01/24|[Using Caret in R to Classify Term Deposit Subscriptions for a Bank](https://heartbeat.fritz.ai/using-caret-in-r-to-classify-term-deposit-subscriptions-for-a-bank-bd40ff5cc15)|
