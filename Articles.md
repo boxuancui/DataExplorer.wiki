@@ -1,6 +1,7 @@
 |Date|Article|
 |---|---|
 |Vignette|[Introduction to DataExplorer](http://boxuancui.github.io/DataExplorer/articles/dataexplorer-intro.html)|
+|2019/06/11|[DataExplorerパッケージで探索的データ解析を手助けする](https://qiita.com/yamano357/items/f17ec92b277b8364e635)|
 |2019/05/10|[Great R packages for data import, wrangling and visualization](https://www.computerworld.com/article/2921176/great-r-packages-for-data-import-wrangling-visualization.html)|
 |2019/05/02|[10 Useful R Packages Data Science & ML Enthusiasts Should Know](https://www.analyticsindiamag.com/10-useful-r-packages-data-science-ml-enthusiasts-should-know/)|
 |2019/04/17|[8 Useful R Packages for Data Science You Aren’t Using (But Should!)](https://www.analyticsvidhya.com/blog/2019/04/8-useful-r-packages-data-science/)|
