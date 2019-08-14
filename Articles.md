@@ -2,6 +2,7 @@
 |---|---|
 |Vignette|[Introduction to DataExplorer](http://boxuancui.github.io/DataExplorer/articles/dataexplorer-intro.html)|
 |2019/07/04|[Into to Exploratory Data Analysis (EDA) Using R](https://jeffreygriesemer.com/into-to-exploratory-data-analysis-eda/)|
+|2019/08/31|[How to Automate EDA with DataExplorer in R](https://www.programmingwithr.com/how-to-automate-eda-with-dataexplorer-in-r/)|
 |2019/06/15|[OnCrawl : Complete API guide with R](https://data-seo.com/2019/06/15/oncrawl-complete-api-guide-with-r/)|
 |2019/06/11|[DataExplorerパッケージで探索的データ解析を手助けする](https://qiita.com/yamano357/items/f17ec92b277b8364e635)|
 |2019/05/10|[Great R packages for data import, wrangling and visualization](https://www.computerworld.com/article/2921176/great-r-packages-for-data-import-wrangling-visualization.html)|
