@@ -1,7 +1,7 @@
 |Date|Article|
 |---|---|
 |Vignette|[Introduction to DataExplorer](http://boxuancui.github.io/DataExplorer/articles/dataexplorer-intro.html)|
-|2019/08/17|[The Landscape of R Packages for Automated Exploratory Data Analysis (R Journal)](https://journal.r-project.org/archive/2019/RJ-2019-033/RJ-2019-033.pdf)|
+|2019/08/17|[(R Journal) The Landscape of R Packages for Automated Exploratory Data Analysis](https://journal.r-project.org/archive/2019/RJ-2019-033/RJ-2019-033.pdf)|
 |2019/08/13|[How to Automate EDA with DataExplorer in R](https://www.programmingwithr.com/how-to-automate-eda-with-dataexplorer-in-r/)|
 |2019/07/04|[Into to Exploratory Data Analysis (EDA) Using R](https://jeffreygriesemer.com/into-to-exploratory-data-analysis-eda/)|
 |2019/06/15|[OnCrawl : Complete API guide with R](https://data-seo.com/2019/06/15/oncrawl-complete-api-guide-with-r/)|
@@ -9,7 +9,7 @@
 |2019/05/10|[Great R packages for data import, wrangling and visualization](https://www.computerworld.com/article/2921176/great-r-packages-for-data-import-wrangling-visualization.html)|
 |2019/05/02|[10 Useful R Packages Data Science & ML Enthusiasts Should Know](https://www.analyticsindiamag.com/10-useful-r-packages-data-science-ml-enthusiasts-should-know/)|
 |2019/04/17|[8 Useful R Packages for Data Science You Aren’t Using (But Should!)](https://www.analyticsvidhya.com/blog/2019/04/8-useful-r-packages-data-science/)|
-|2019/03/27|[The Landscape of R Packages for Automated Exploratory Data Analysis (arXiv)](https://arxiv.org/pdf/1904.02101.pdf)|
+|2019/03/27|[(arXiv) The Landscape of R Packages for Automated Exploratory Data Analysis](https://arxiv.org/pdf/1904.02101.pdf)|
 |2019/01/24|[Using Caret in R to Classify Term Deposit Subscriptions for a Bank](https://heartbeat.fritz.ai/using-caret-in-r-to-classify-term-deposit-subscriptions-for-a-bank-bd40ff5cc15)|
 |2019/01/04|[Classifying pulsar stars using AI techniques](https://medium.com/duke-ai-society-blog/classifying-pulsar-stars-using-ai-techniques-d2be70c0f691)|
 |2018/12/31|[2018’s Top 7 Libraries and Packages for Data Science and AI: Python & R](https://heartbeat.fritz.ai/top-7-libraries-and-packages-of-the-year-for-data-science-and-ai-python-r-6b7cca2bf000)|
