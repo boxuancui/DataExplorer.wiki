@@ -1,6 +1,7 @@
 |Date|Article|
 |---|---|
 |Vignette|[Introduction to DataExplorer](http://boxuancui.github.io/DataExplorer/articles/dataexplorer-intro.html)|
+|2019/08/17|[The Landscape of R Packages for Automated Exploratory Data Analysis](https://journal.r-project.org/archive/2019/RJ-2019-033/RJ-2019-033.pdf)|
 |2019/08/13|[How to Automate EDA with DataExplorer in R](https://www.programmingwithr.com/how-to-automate-eda-with-dataexplorer-in-r/)|
 |2019/07/04|[Into to Exploratory Data Analysis (EDA) Using R](https://jeffreygriesemer.com/into-to-exploratory-data-analysis-eda/)|
 |2019/06/15|[OnCrawl : Complete API guide with R](https://data-seo.com/2019/06/15/oncrawl-complete-api-guide-with-r/)|
