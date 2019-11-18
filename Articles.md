@@ -1,6 +1,8 @@
 |Date|Article|
 |---|---|
 |Vignette|[Introduction to DataExplorer](http://boxuancui.github.io/DataExplorer/articles/dataexplorer-intro.html)|
+|2019/11/13|[The 20 Best R Machine Learning Packages in 2019](https://www.ubuntupit.com/best-r-machine-learning-packages/)|
+|2019/11/11|[Logistic Regression in R: A Classification Technique to Predict Credit Card Default](https://blog.datasciencedojo.com/logistic-regression-in-r-tutorial/)|
 |2019/08/28|[6 Useful R Packages for Data Science & Machine Learning](https://medium.com/@poulomifromivy/6-useful-r-packages-for-data-science-machine-learning-7827a0462252)|
 |2019/08/17|[(R Journal) The Landscape of R Packages for Automated Exploratory Data Analysis](https://journal.r-project.org/archive/2019/RJ-2019-033/RJ-2019-033.pdf)|
 |2019/08/13|[How to Automate EDA with DataExplorer in R](https://www.programmingwithr.com/how-to-automate-eda-with-dataexplorer-in-r/)|
