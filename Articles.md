@@ -1,6 +1,7 @@
 |Date|Article|
 |---|---|
 |Vignette|[Introduction to DataExplorer](http://boxuancui.github.io/DataExplorer/articles/dataexplorer-intro.html)|
+|2020/01/21|[Product Price Prediction: A Tidy Hyperparameter Tuning and Cross Validation Tutorial](https://www.business-science.io/code-tools/2020/01/21/hyperparamater-tune-product-price-prediction.html)|
 |2019/11/13|[The 20 Best R Machine Learning Packages in 2019](https://www.ubuntupit.com/best-r-machine-learning-packages/)|
 |2019/11/11|[Logistic Regression in R: A Classification Technique to Predict Credit Card Default](https://blog.datasciencedojo.com/logistic-regression-in-r-tutorial/)|
 |2019/08/28|[6 Useful R Packages for Data Science & Machine Learning](https://medium.com/@poulomifromivy/6-useful-r-packages-for-data-science-machine-learning-7827a0462252)|
