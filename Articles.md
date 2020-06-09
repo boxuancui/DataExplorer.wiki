@@ -2,6 +2,9 @@
 |---|---|
 |Vignette|[Introduction to DataExplorer](http://boxuancui.github.io/DataExplorer/articles/dataexplorer-intro.html)|
 |2020/06/09|[Top 12 R Packages For Machine Learning In 2020](https://analyticsindiamag.com/top-12-r-packages-for-machine-learning-in-2020/)|
+|2020/06/01|[Useful R Packages for Exploratory Data Analysis](https://www.avery-robbins.com/2020/06/01/first-post-ever/)|
+|2020/05/22|[HR Predictive Analytics : Assessing manager performance (part 1)](https://towardsdatascience.com/hr-predictive-analytics-assessing-manager-performance-part-1-841fc56eff12)|
+|2020/05/21|[Powerful Package for Machine Learning, Hyperparameter Tuning (Grid & Random Search), Shiny App](https://datascienceplus.com/powerful-package-for-machine-learning-hyperparameter-tuning-grid-random-search/)|
 |2020/01/21|[Product Price Prediction: A Tidy Hyperparameter Tuning and Cross Validation Tutorial](https://www.business-science.io/code-tools/2020/01/21/hyperparamater-tune-product-price-prediction.html)|
 |2019/11/13|[The 20 Best R Machine Learning Packages in 2019](https://www.ubuntupit.com/best-r-machine-learning-packages/)|
 |2019/11/11|[Logistic Regression in R: A Classification Technique to Predict Credit Card Default](https://blog.datasciencedojo.com/logistic-regression-in-r-tutorial/)|
