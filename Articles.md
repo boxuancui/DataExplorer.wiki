@@ -1,6 +1,10 @@
 |Date|Article|
 |---|---|
 |Vignette|[Introduction to DataExplorer](http://boxuancui.github.io/DataExplorer/articles/dataexplorer-intro.html)|
+|-|-|
+|2020/06/20|[R: 新しいサンプル・データを用いたR入門, dataexploratory, rstudio cloud ver. 1](http://www.mishou.be/2020/06/20/r-%E6%96%B0%E3%81%97%E3%81%84%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%E3%83%BB%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E7%94%A8%E3%81%84%E3%81%9Fr%E5%85%A5%E9%96%80-dataexploratory-rstudio-cloud-ver-1/)|
+|2020/06/12|[Powerful Packages to Boost your Exploratory Data Analysis Performance](https://towardsdatascience.com/powerful-packages-to-boost-your-exploratory-data-analysis-performance-bb0db4744530)|
+|2020/06/11|[Top 6 R language packages for ML in 2020](https://content.techgig.com/top-6-r-language-packages-for-ml-in-2020/articleshow/76317577.cms)|
 |2020/06/09|[Top 12 R Packages For Machine Learning In 2020](https://analyticsindiamag.com/top-12-r-packages-for-machine-learning-in-2020/)|
 |2020/06/01|[Useful R Packages for Exploratory Data Analysis](https://www.avery-robbins.com/2020/06/01/first-post-ever/)|
 |2020/05/22|[HR Predictive Analytics : Assessing manager performance (part 1)](https://towardsdatascience.com/hr-predictive-analytics-assessing-manager-performance-part-1-841fc56eff12)|
