@@ -2,6 +2,7 @@
 |---|---|
 |Vignette|[Introduction to DataExplorer](http://boxuancui.github.io/DataExplorer/articles/dataexplorer-intro.html)|
 |-|-|
+|2021/03/02|[Automatic Exploratory Data Analysis in R with DataExplorer](https://www.business-science.io/code-tools/2021/03/02/use-dataexplorer-for-EDA.html)|
 |2021/01/17|[R package reviews \| DataExplorer \| explore your data quick!](https://youtu.be/W3xErD6qIzg)|
 |2021/01/11|[Effective Feature Selection: Recursive Feature Elimination Using R](https://towardsdatascience.com/effective-feature-selection-recursive-feature-elimination-using-r-148ff998e4f7)|
 |2020/11/14|[Analisis Exploratorio (EDA) en tres patadas](https://medium.com/tacosdedatos/analisis-exploratorio-eda-en-tres-patadas-ac6c8d5b96e6)|
